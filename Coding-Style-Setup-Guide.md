@@ -1,5 +1,3 @@
----
-
 ## Coding Style Setup Guide — Google Java Style (IntelliJ)
 
 This guide outlines how to configure your IntelliJ IDEA to follow the [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html) using the `intellij-java-google-style.xml` file for our Spring Boot project.
