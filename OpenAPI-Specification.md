@@ -1,5 +1,3 @@
-How to Use OpenAPI Docs for Development
-
 > **Purpose**: To help all team members view and understand the API specifications for backend/frontend integration based on the shared OpenAPI contract.
 
 > **Tool**: [Swagger Editor Next](https://editor-next.swagger.io/)
