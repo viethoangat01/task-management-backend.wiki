@@ -4,10 +4,10 @@ This guide outlines how to configure your IntelliJ IDEA to follow the [Google Ja
 
 ### Why Follow a Coding Style?
 
-* ✅ Ensures **consistent code formatting** across the team
-* 🔍 Improves **code readability** and maintainability
-* 👥 Minimizes unnecessary diffs in pull requests
-* 🚀 Enables smoother collaboration and faster onboarding
+* Ensures **consistent code formatting** across the team
+* Improves **code readability** and maintainability
+* Minimizes unnecessary diffs in pull requests
+* Enables smoother collaboration and faster onboarding
 
 ---
 
@@ -73,7 +73,7 @@ To ensure consistent formatting automatically:
 
 ---
 
-### ❓ Need Help?
+### Need Help?
 
 If you encounter any issues with formatting or setup:
 
