@@ -1,5 +1,5 @@
 # Entity Relationship Diagram Design
-Wait for designing....
+<img width="847" alt="image" src="https://github.com/user-attachments/assets/80c6ba8f-bed8-42ba-a4ac-1c16df3a724c" />
 
 # Entity Attributes
 ## 1. **User**
