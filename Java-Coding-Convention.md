@@ -43,19 +43,24 @@
 
 ### Recommended Structure
 
-```text
-src/main/java/com/example/project/
-├── config/          # Spring configuration classes (e.g., CORS, Swagger)
-├── controller/      # REST controllers
-├── dto/             # Request and response DTOs
-├── entity/          # JPA entities
-├── exception/       # Custom exceptions and global handlers
-├── repository/      # Spring Data JPA repositories
-├── security/        # Security config (filters, JWT, UserDetails, etc.)
-├── service/         # Business logic and interfaces
-├── util/            # Utility/helper classes
 ```
+com.personal.taskmanagement
+├── config
+│   └── aop
+├── controller
+├── entity
+├── model
+│   ├── constant
+│   ├── dto
+│   ├── exception
+│   └── vo
+├── repository
+├── security
+├── service
+├── util
+└── TaskManagementApplication.java
 
+```
 ---
 
 ### Help
